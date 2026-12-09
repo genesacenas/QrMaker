@@ -1,6 +1,14 @@
 # QrMaker
 An app use to create QR code from text,  put logo, share or save the QR Code locally. Best for business or personal use.
 
+![QrMaker face](docs/qrmaker-face.jpg)
+
+*The whole face: text, style, logo, generate — with Save and Share waiting at the bottom. Nothing else, because nothing else is needed.*
+
+![QrMaker at work](docs/qrmaker-working.jpg)
+
+*At work: this repo's own address as the text, the maker's mark in the center — and the code still scans, because the logo lives inside the error-correction budget, not over the data.*
+
 ---
 
 One file. That is the whole app — a single `MainActivity.java` of about
